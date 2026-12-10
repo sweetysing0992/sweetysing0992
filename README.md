@@ -6,6 +6,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
+<a href="https://github.com/sweetysing0992/Weather-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-weather-app-dark.svg"><img src="assets/project-weather-app-light.svg" width="49%" alt="Weather-app"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
