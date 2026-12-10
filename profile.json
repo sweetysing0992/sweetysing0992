@@ -17,7 +17,9 @@
     "buttons",
     "wave"
   ],
-  "hidden": [],
+  "hidden": [
+    "stack"
+  ],
   "hero": {
     "greeting": "Hey , I'm",
     "name": "",
