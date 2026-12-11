@@ -1,7 +1,7 @@
 {
- "key": "e082254e",
+ "key": "d9dbe4c6",
  "stars": 2,
- "contributions": 3,
+ "contributions": 13,
  "repos": 2,
  "followers": 1,
  "languages": [
@@ -117,21 +117,25 @@
    {
     "c": 2,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
-  "longest": 1
+  "current": 2,
+  "longest": 2
  },
  "pins": [],
  "all": [
   {
-   "name": "Weather-app",
-   "url": "https://github.com/sweetysing0992/Weather-app",
+   "name": "cloudora-weather",
+   "url": "https://github.com/sweetysing0992/cloudora-weather",
    "text": "A normal weather app",
    "fork": false,
    "stars": 2,
